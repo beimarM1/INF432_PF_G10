@@ -1,0 +1,10 @@
+# Probado con Python 3.9+ (en 3.9 usar numpy 1.26.x; numpy 2.1+ requiere Python 3.10+)
+pandas==2.2.3
+numpy==1.26.4
+pyodbc==5.2.0
+sqlalchemy==2.0.36
+prophet==1.1.6
+statsmodels==0.14.4
+scikit-learn==1.5.2
+matplotlib==3.9.2
+jupyter==1.1.1

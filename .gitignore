@@ -1,0 +1,43 @@
+# No se suben a GitHub
+
+# train.csv pesa más de 100 MB (enlace de Drive en el README).
+# test.csv y sample_submission.csv no se usan en el proyecto.
+data/raw/train.csv
+data/raw/test.csv
+data/raw/sample_submission.csv
+store-sales-time-series-forecasting.zip
+
+# Copia anterior de Power BI. La entrega es INF432_PF_G10_Informes.pbix
+powerbi/proyecto.pbix
+
+# Notas internas de revisión
+ANOTACIONES_REVISION.md
+docs/ANOTACIONES_REVISION_COMPLETA.md
+
+# Material del curso, no del proyecto
+INF432_PF_Enunciado.docx
+INF432_PF_Plantilla_Informe.docx
+INF432_PF_Plantilla_Diapositivas.pptx
+1. U5_TemaA_DW_moderno_proyecto.pptx
+1. U5_TemaA_DW_moderno_proyecto_Teoria_y_Practica.pdf
+
+# Entorno de Python y caché
+mineria/.venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Editor
+.cursor/
+.vscode/
+
+# Secretos y temporales
+.env
+*.secrets.json
+*.bak
+**/.pbi/
+**/*.pbix.cache
+Thumbs.db
+.DS_Store
